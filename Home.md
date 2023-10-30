@@ -1,4 +1,4 @@
-# 프로젝트 이름 : SpringBoot CRUD Community
+# 프로젝트 이름 : SpringBoot CRUD Community📒
 
 ## 📚프로젝트 목적
 
@@ -6,7 +6,7 @@ SpringBoot를 이용하여 가벼운 CRUD와 로그인 회원가입 및
 페이징처리, 파일처리을 연습해보는 목적인
 1인 토이 프로젝트
 
- ## Tools
+ ## 🗡Tools
 - **Java**
 - **Spring Boot**
 ### DB
@@ -34,7 +34,7 @@ SpringBoot를 이용하여 가벼운 CRUD와 로그인 회원가입 및
 </a>
 <br><br>
 
-## ERD구성
+## 💡ERD구성
 
 <details open>
 <summary>ERD</summary>
