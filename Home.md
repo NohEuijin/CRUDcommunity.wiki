@@ -6,6 +6,12 @@ SpringBoot를 이용하여 가벼운 CRUD와 로그인 회원가입 및
 페이징처리, 파일처리을 연습해보는 목적인
 1인 토이 프로젝트
 
+ ## Tools
+- **Java**
+- **Spring Boot**
+### DB
+- **Oracle**
+
 ### 📖목록 WIkI 이동
 <a href="https://github.com/NohEuijin/CRUDcommunity/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%E2%80%90%EB%A1%9C%EA%B7%B8%EC%9D%B8"> 
 📄회원가입-로그인 WIKI 이동
@@ -38,9 +44,3 @@ SpringBoot를 이용하여 가벼운 CRUD와 로그인 회원가입 및
   </a>
 
 </details>
-
- ## Tools
-- **Java**
-- **Spring Boot**
-### DB
-- **Oracle**
