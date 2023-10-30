@@ -10,7 +10,7 @@ SpringBoot를 이용하여 가벼운 CRUD와 로그인 회원가입 및
   - [ERD구성](#erd구성)
   - [Tools](#tools)
   - [작업 내용](#작업-내용)
-    - [회원가입-로그인 WIKI로 이동](#로그인-회원가입입--wiki로-이동)
+    - [회원가입-로그인 WIKI로 이동](#https://github.com/NohEuijin/CRUDcommunity.wiki.git)
     - [페이징처리-글상세보기 WIKI로 이동](#페이징처리-글상세보기-wiki로-이동)
     - [글쓰기 WIKI로 이동](#글쓰기-wiki로-이동)
     - [글 수정, 삭제 WIKI로 이동](#글수정-삭제-wiki로-이동)
